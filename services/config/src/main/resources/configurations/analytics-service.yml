@@ -1,0 +1,10 @@
+server:
+  port: 8060
+
+spring:
+  kafka:
+    bootstrap-servers: kafka:9092
+    streams:
+      application-id: analytics-service
+      default-key-serde: org.apache.kafka.common.serialization.Serdes$StringSerde
+      default-value-serde: org.apache.kafka.common.serialization.Serdes$StringSerde
